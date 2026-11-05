@@ -5,17 +5,17 @@
   "start_url": "https://vamoscantando.blogspot.com/",
   "scope": "https://vamoscantando.blogspot.com/",
   "display": "standalone",
-  "background_color": "#005E67",
-  "theme_color": "#005E67",
+  "background_color": "#028090",
+  "theme_color": "#028090",
   "orientation": "portrait",
   "icons": [
     {
-      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDNlg6r4IoE4prjEIawZVmmheqBkxSr6pAJ0bow_BdUa-fr-rHwe6stIqVsVMmMWffyVpvmzGiiU4AEECKQxYSG607SEQIMsak2lmBM_vjU-ZdXau5MuWTnadg7hcKj3lMuhWVx4pksS3lX29cRcqRWmsUubwGFXE-4GD6zsBe_Nel7I7JBgKivdF73YNE?v=2",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2bhO_sePwaTCjcLoq7rHp6xrVso6pcxMZ-nfLKlHI19Fx2yIvaDg6ftuSrOAbAxejnwXswaqTkoZWH1Ae8hfFIYJqCUNOr0EFg3VknJy9rsZuDljpqr2450Uxkj_ji3Jm7vHz4DKSzmIBSlr6Zz4rlkNkFxVy2G_-68LpVgmK2HKXyZSEZkEwu6VzW-pJ?v=2",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiv9S4-L2R9yxWZMLvMx29XSivbVzbxvjR4zCbOCYZVOYmV66B_hZI7TPMnq9kMnMEpkIoTLnBxYPPdiUMW9MBWUOW8ZA7zvGTaRhGzdbVf1acpYSxb3Zb2JCL2I8A4zoLHpJrOV8WWlgBlhaCnnriPEScQ4esVpEM7SNytmIPFJyw9I9fqvisSj91YuD3e?v=2",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9b0cBYdv9M8bVsW61zYN_JTsOw_5Np48YDdUXgY8njz5T038sN0iGpWNj3d_X-g-1UgJAcyR8UbOdkmf1AI52itVmpQE0CZDhUT1oSBW0gQYbVYGm9duC9C8KP5RTdillJ5F4VECjp14co4aT7S37jhmahHmFuHnRGHqi-LjByVjh0dfiEGkSImcXQTH8?v=2",
       "sizes": "512x512",
       "type": "image/png"
     }
